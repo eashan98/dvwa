@@ -1,0 +1,7 @@
+env:
+  - name: SVC_WEBSTATUS_REDIS_HOST
+    value: "redis.internal.example"
+  - name: SVC_WEBSTATUS_REDIS_PASS
+    value: "ABC!D#EFlklmonpqrst6"
+  - name: CLEARING_CONTRACT_PATH
+    value: "/opt/app/contracts"
